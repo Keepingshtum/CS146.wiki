@@ -1,6 +1,6 @@
 Welcome to the CS146 wiki!
 
-For now, this is the home of FAQs, but that might change in the future. 
+For now, this is only the home of FAQs, but that might change in the future. 
 
 Quick Links: 
 
