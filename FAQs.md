@@ -3,3 +3,6 @@
 
 ### I submitted a pull request some time ago, but you haven't merged it. What's going on?
 * There's only one of me and 44 of you, so it may take some time for me get around to your PR. Don't panic, if I haven't left comments or closed the PR, I probably haven't seen it.
+
+### I submitted a pull request some time ago. Changes were requested, but the PR was closed before I could make them. What happened?
+* I will close PRs I've requested changes on after 5 days of no activity. At that point, anyone else can swoop in and steal your extra credit!
